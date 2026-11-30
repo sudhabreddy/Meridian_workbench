@@ -1,0 +1,14 @@
+# Meridian Workbench settings.
+# Environment variables MERIDIAN_BATCH_DATE and MERIDIAN_AI_MODE override these.
+# this is the file just as appsettings file in .net 
+
+[paths]
+data_dir = "data"
+output_dir = "outputs"
+fixtures_dir = "fixtures"
+
+[rules]
+batch_date = "2025-03-12"
+
+[ai]
+mode = "recorded"

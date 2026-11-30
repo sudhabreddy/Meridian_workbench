@@ -1,0 +1,5 @@
+python-dotenv>=1.2
+
+[dev]
+ruff>=0.17
+pytest>=8
