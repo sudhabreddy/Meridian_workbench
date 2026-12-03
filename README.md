@@ -8,12 +8,12 @@
       Click Install Now.
       Wait for installation to complete.
 2.  If you have already installed Python
-You can add it manually:
-1. Search Windows for Edit the system environment variables.
-2. Click Environment Variables.
-3. Under User variables, select Path.
-4. Click Edit → New.
-5. Add your Python installation directory and its Scripts directory. 
+      You can add it manually:
+      1. Search Windows for Edit the system environment variables.
+      2. Click Environment Variables.
+      3. Under User variables, select Path.
+      4. Click Edit → New.
+      5. Add your Python installation directory and its Scripts directory. 
 
 Meridian Workbench reads a batch of order cases and flags the ones that need attention: orders that are past their promised date and not yet closed. For each case it writes an evidence-backed result to `outputs/attention_report.json` and prints a summary of the flagged cases.
 
